@@ -6,8 +6,10 @@
 
 Building production multi-tenant web platforms, payment & billing pipelines, cloud infrastructure, and applied ML systems.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-briamtorres.com-18181B?style=flat-square&logo=vercel&logoColor=white)](https://briamtorres.com)
+[![Company](https://img.shields.io/badge/Company-cromneon.com-18181B?style=flat-square&logo=cloudflare&logoColor=white)](https://cromneon.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Briam_Torres-18181B?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/briam-torres-salamanca/)
 [![Email](https://img.shields.io/badge/Email-briamsttorres%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=white)](mailto:briamsttorres@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-BriamTorres-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/BriamTorres)
 
 </div>
 
@@ -49,5 +51,7 @@ Building production multi-tenant web platforms, payment & billing pipelines, clo
 
 Open to **Full-Stack / SaaS Engineering**, **Backend**, and **Data Science / ML** opportunities.
 
+- **Portfolio:** [briamtorres.com](https://briamtorres.com)
+- **Company:** [cromneon.com](https://cromneon.com)
+- **LinkedIn:** [linkedin.com/in/briam-torres-salamanca](https://www.linkedin.com/in/briam-torres-salamanca/)
 - **Email:** `briamsttorres@gmail.com`
-- **GitHub:** [@BriamTorres](https://github.com/BriamTorres)
